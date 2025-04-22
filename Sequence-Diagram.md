@@ -1,3 +1,4 @@
+# Sequence Diagrams of Dr.Plant Application
 ## Sequence Diagram of Entering Home Page
 ![home_page](https://github.com/user-attachments/assets/becb1d1f-f417-45b9-b74d-0ab8b61a0c0f)
 
